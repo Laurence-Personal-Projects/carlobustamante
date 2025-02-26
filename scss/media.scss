@@ -1,0 +1,254 @@
+@use 'modules/variables' as var;
+@use 'modules/mixins' as mixins;
+
+@media only screen and (max-width:1800px) {
+    /*Banner*/
+    .about-section {
+        .banner-mainbox {
+            .banner-content {padding-left:3vw;}
+        }
+    }
+    /*Banner*/
+
+    /*Middle*/
+    .middle-section {
+        .mid-main-box {
+       
+            .mid-info-box-2 {padding:80px;}
+        }
+    }
+        /*Middle*/
+}
+
+@media only screen and (max-width:1440px) {
+     /*Middle*/
+     .middle-section {
+        .mid-main-box {
+            .mid-info-box-2 {min-height:0;}
+        }
+    }
+    /*Middle*/
+}
+
+@media only screen and (max-width:1023px) {
+    /*Google Review*/
+    .ti-widget.ti-goog {
+        .ti-header {padding-left:0 !important;margin-bottom:0px !important;}
+        .ti-reviews-container {padding-top:30px !important;
+            .ti-controls {display:block !important;
+            }
+        }
+    }
+}
+@media only screen and (max-width:1024px) {
+    body.logged-in .cb-video {height:86vh !important;}
+
+    .is_laptop {display:block;}
+    .is_desktop {display:none;}
+
+    /*Header*/
+    #header-nav-box {height:auto;
+        .header-main-section {padding:12px 24px;}
+        .header-container-box {align-items:center;}
+        .header-logo {max-width:121px;}
+    }
+    .header-hamburger-menu {display: block;}
+    .header-menu-items.is-desktop {display:none;}
+    /*END Header*/
+
+    /*Banner*/
+    .about-section {
+        margin-bottom:60px;
+        .banner-mainbox {
+            min-height:0;
+            .banner-content {width:100%;padding:40px 24px;
+                .bnr-inner-content {max-width:100%;padding:0;
+                    h4 {font-size:var.$font_32;margin-bottom:16px;letter-spacing:0;}
+                    p {font-size:var.$font_16;}
+                }
+            }
+            .banner-video {
+                .cb-video {height:92vh;}
+                width:100%;min-height:0;position: relative;
+                .banner-tagline {transform:scale(0.8) !important;left:0;top:inherit;bottom:-65px;width:150px;height:150px;
+                    &:after {width:180px;height:180px;}
+                }
+                .bnr-tagline-text,.bnr-tagline-icon {width:130px !important;height:130px !important;}
+            }
+        }
+    }
+    /*Banner*/
+
+    /*Middle*/
+    .middle-section {
+        padding:0;margin-top:0;
+        .mid-main-box {align-items:flex-end;padding:40px 24px;
+            .mid-info-box-1 {width:50%;padding-left:0;padding:0;
+                h4 {font-size:var.$font_24;padding-bottom:16px;margin-bottom:16px;}
+                .middle-img {width:100%;}
+            }
+    
+            .mid-info-box-2 {width:50%;min-height:0;padding:0 24px 40px;
+                h4  {font-size:var.$font_30;margin-bottom:16px;}
+                p {margin-bottom:16px;font-size:var.$font_16;}
+            }
+        }
+    }
+    /*Middle*/
+
+    /*Footer*/
+    .footer-section {
+        padding:40px 24px;
+        .ftr-main-box {
+            .ftr-box-1 {width:100%;order:2;padding:0;}
+            .ftr-box-2 {width:100%;order:1;padding:0;margin-bottom:60px;
+                .form-contact {margin-bottom:24px;
+                    form {
+                        .wpforms-field-container {gap:24px 0;}
+                        input[type="submit"], button[type="submit"] {margin-top:24px;}
+                    }
+                }
+
+                .contact-list {margin-top:40px;
+                    li {width:32% !important;}
+                }
+            }
+        }
+    }
+
+    .oakwyn-logo {max-width:122px;}
+    /*Footer*/
+}
+
+@media only screen and (max-width:768px) {
+    body.logged-in #header-nav-box {top:46px !important;}
+
+    .btn-default {padding:8px 16px;}
+
+    /*Header*/
+    #header-nav-box {
+        .header-logo {max-width:80px;}
+    }
+    .header-hamburger-menu {display: block;}
+    .header-menu-items.is-desktop {display:none;}
+    /*END Header*/
+
+    /*Banner*/
+    .about-section {
+        .banner-mainbox {
+            .banner-video {
+                .banner-tagline {transform:scale(0.8) !important;left:0;top:inherit;bottom:-45px;width:110px;height:110px;
+                    &:after {width:130px;height:130px;}
+                }
+                .bnr-tagline-text,.bnr-tagline-icon {width:90px !important;height:90px !important;}
+            }
+        }
+    }
+    /*Banner*/
+
+    /*Middle*/
+    .middle-section {
+        .mid-main-box {align-items:flex-start;padding:40px 24px;
+            .mid-info-box-1 {width:100%;padding:0;
+                h4 {font-size:var.$font_30;padding-bottom:16px;margin-bottom:16px;display:block;text-align:center;}
+                .middle-img {width:100%;}
+            }
+    
+            .mid-info-box-2 {width:100%;padding:24px 0;
+                h4 {font-size:var.$font_20;display:none;}
+                .mid-info-2-inner-content {width:100%;}
+            }
+        }
+    }
+
+    .mid-counter-section {flex-direction: column;gap: 24px;padding:24px 0 40px;
+        [class^='step-counter-box'] {width:100%;}
+    }
+
+    .social-section {padding:0 24px;
+        .social-main-box {
+            padding:30px 0;
+            &:before {content:'';top:0;}
+            .social-btn {margin-bottom:-45px !important;position: relative;z-index:20;display: block;margin-top:20px;
+                &.google-btn {margin-bottom:5px !important;}
+                &.sb-it {margin-bottom:-48px !important;}
+            }
+
+            .social-header-box {
+                .social-header-icon {margin-top:0;}
+                .google-btn {margin-top:0;}
+            }
+
+            /*Smash Youtube*/
+            .sb_youtube {
+                .sb_youtube_header  {margin-bottom:40px;}
+                .sby_header_text {
+                    h3 {width:120px;}
+                }
+            }
+        }
+    }
+    /*Middle*/
+
+        /*Footer*/
+        .footer-section {
+            .ftr-main-box {
+                .ftr-box-2 {
+                    .form-contact {
+                        form {
+                            .wpforms-field {flex-direction:column;}
+                            label {font-size:var.$font_18;text-align:left;width:100%;}
+                        }
+                    }
+    
+                    .contact-list {margin-top:40px;gap:24px;
+                        li {width:100% !important;
+                            &:last-child {
+                                i {top:2px;transform:none;}
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        /*Footer*/
+
+    .oakwyn-logo {max-width:94px;}
+}
+
+@media only screen and (max-width:600px) {
+    body.logged-in #header-nav-box {top:0 !important;}
+
+    .oakwyn-address {flex-wrap:nowrap;align-items:center;}
+}
+
+@media only screen and (max-width:479px) {
+    .footer-section {
+        .ftr-main-box {
+            .ftr-box-2 {
+                .contact-list {flex-direction:column;}
+            }
+        }
+    }
+    /*Google Review*/
+    .ti-widget.ti-goog {
+        .ti-reviews-container {
+            .ti-controls {display:none !important;
+            }
+
+            .ti-controls-line {
+                .dot {background:var.$bg_black_color;}
+            }
+        }
+    }
+}
+
+@media only screen and (max-width:378px) {
+    .social-section {
+        .social-main-box {
+            .social-header-box {
+                .google-btn {margin-top:20px;}
+            }
+        }
+    }
+}

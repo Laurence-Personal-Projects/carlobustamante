@@ -1,0 +1,111 @@
+@use 'modules/variables' as var;
+@use 'modules/mixins' as mixins;
+
+/*Header*/
+
+// if logged as admin adjust top px
+body.logged-in #header-nav-box {top:30px !important;}
+
+.close-icon-holder {display:flex;flex-wrap:wrap;justify-content:flex-end;}
+.close-icon-box {width:32px;height:32px;position:relative;background:rgba(255,255,255,0.3);@include mixins.flex_center;border-radius:var.$radius_100_percent;align-items:center;justify-content:flex-end;
+
+    &.is-popup-close {transform:none;}
+    i {font-size:var.$font_20;color:var.$text_color;}
+}
+
+.header-top-section {padding:10px;background:var.$bg_black_color;text-align:center;
+    p {color:var.$text_white_color;font-size:var.$font_14;
+        a {color:var.$text_white_color;font-size:var.$font_14;
+            &:hover {text-decoration:underline;}
+        }
+    }
+}
+
+#header-nav-box {z-index:99;position:fixed;background:transparent;left:0;right:0;top:0;width:100%;
+    .header-main-section {padding:12px 24px;transition:all 0.3s linear;
+        /*is background white*/
+        &.is-cb-white {background:var.$bg_white;padding:6px 24px;
+            .header-logo {max-width:80px;
+                .custom-logo {filter:none !important;}
+            }
+            .header-main-section {padding:8px 24px;}
+    
+            .header-menu-list {
+                .menu-item {
+                    &.current-menu-item {
+                        a { text-decoration:underline;}
+                    }
+                    a {font-size:var.$font_14;color:var.$text_color;
+                        &:hover {text-decoration:underline;}
+                    }
+                }
+            }
+
+            .header-hamburger-menu {
+                &::before, &::after, span {background:var.$bg_black_color !important;}
+            }
+        }
+    }
+    .header-container-box {@include mixins.flex_between;}
+    .header-logo {max-width:90px;width: 100%;position:relative;z-index:10;transition:all 0.2s linear;
+        .custom-logo {filter:invert(100) brightness(100);transition:all 0.3s linear;}
+    }
+
+    .main-nav-box {
+        padding:10px 0;
+    }
+}
+
+.header-menu-list {@include mixins.flex_between;gap:10px 30px;position: relative;z-index:80;
+    .menu-item {
+        &.current-menu-item {
+            a { text-decoration:underline;}
+        }
+        a {
+            padding:12px;display: block;color:var.$text_white_color;font-weight:var.$font_weight_800;font-size:var.$font_16;transition:all 0.3s linear;
+            font-family:var.$font_gilroy;text-transform:uppercase;
+            &:hover {text-decoration:underline;}
+        }
+    }
+}
+
+//Header hamburger menu
+.header-hamburger-menu {width: 21px;height: 14px;position: relative;cursor: pointer;display:none;
+
+    &::before {top: 0;left: 0;content: "";position: absolute;right: 0;height: 2px;background:var.$bg_white;border-radius:var.$radius_10;}
+
+    span {content: "";position: absolute;right: 0;height: 2px;background:var.$bg_white;border-radius:var.$radius_10;left: 0;top: 50%;transform: translateY(-50%);}
+
+    &::after {content: "";position: absolute;right: 0;height: 2px;background:var.$bg_white;border-radius:var.$radius_10;top: auto;bottom: 0;left: 0;}
+}
+
+/*Header Popup*/
+.header-menu-popup {background:rgba(0,0,0,0.5);position:fixed;width:100%;height:100%;left:0;top:0;z-index:99;display:none;
+    
+    .header-popup-container {width:100%;margin:0 auto;background:var.$bg_white;padding:12px 12px 24px;position: relative;
+    
+        .header-popup-content {
+            .header-mobile-box {
+                ul {
+                    display:flex;flex-wrap:wrap;flex-direction:column;gap:10px;
+                    li {
+                        width:100%;
+                        &.current-menu-item {
+                            a { color:var.$secondary_color; }
+                        }
+                        a {
+                            border-color: var.$dark_color;padding:6px 0;color:var.$text_color;font-weight:var.$font_weight_800;display:block;text-align:left;
+        
+                            &:hover { color:var.$secondary_color; }
+                        }
+                    }
+                }
+                
+            }
+        }
+    }
+}
+
+// if logged as admin adjust top px
+body.logged-in .header-menu-popup {padding-top:45px !important;}
+/*End >> Header*/

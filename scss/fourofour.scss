@@ -1,0 +1,14 @@
+@use 'modules/variables' as var;
+@use 'modules/mixins' as mixins;
+
+.error-404 {
+    text-align:center;width:100%;display:flex;align-items:center;justify-content:center;height:85vh;background:url("#{var.$url_path}/images/home/middle-pattern-@2x.webp") no-repeat center top/cover;
+
+    .heading-title {font-weight:var.$font_weight_500;@include mixins.sub_heading;color:var.$error_color;font-size:var.$font_40;margin-bottom:40px;}
+    .heading-desc {color:var.$text_color;font-family:var.$font_gilroy;font-size:var.$font_18;line-height:150%;}
+
+    .fourofour-button {background:var.$secondary_color;color:var.$text_white_color;font-family:var.$font_gilroy;font-weight:var.$font_weight_500;font-size:var.$font_16;text-transform:uppercase;padding:12px 32px;transition:all 0.3s linear;border-radius:var.$radius_8;
+        &:hover {background:var.$text_color;}}
+
+    .error-suggestions {margin-top:30px;}
+}

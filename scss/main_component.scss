@@ -1,0 +1,23 @@
+@use 'modules/variables' as var;
+@use 'modules/mixins' as mixins;
+@use 'header.scss'; //header style
+@use 'home/home.scss'; //home style
+@use 'reset.scss'; // reset style
+@use 'font.scss'; // font style
+@use 'footer.scss'; //footer style
+@use 'fourofour.scss'; //404 style
+
+/*Presets*/
+html {scroll-behavior: smooth;scroll-padding-top:40px;}
+
+body {background:var.$bg_white;}
+.wrapper {position: relative;width:1660px;max-width:100%;padding:0;margin:0 auto;}
+a {text-decoration:none;}
+img {max-width:100%;vertical-align:top;height:auto;image-rendering: -webkit-optimize-contrast;}
+h1,h2,h3,h4,h5,h6,span,p,ul,li,a,button,small,div {font-family:var.$font_gilroy;color:var.$text_color;}
+
+.btn-default {background:var.$text_color;color:var.$text_white_color;font-family:var.$font_gilroy;font-weight:var.$font_weight_500;font-size:var.$font_16;text-transform:uppercase;padding:12px 32px;transition:all 0.3s linear;
+    &:hover {background:var.$text_color;}
+}
+
+.is_laptop {display:none;}

@@ -1,0 +1,25 @@
+@use '../modules/variables' as var;
+
+/*Start of Mixin variables*/
+@mixin flex_between {display:flex;flex-wrap:wrap;justify-content:space-between;}
+@mixin flex_center {display:flex;flex-wrap:wrap;justify-content:center;}
+
+@mixin link_text {font-weight:var.$font_weight_500;font-size: var.$font_18;line-height: 24px;color:var.$text_white_color;transition:all 0.3s linear;}
+@mixin link_text_hover {color:var.$violet_color;}
+
+@mixin sub_heading {line-height:120%;color:var.$secondary_color;font-family:var.$font_gilroy;font-weight:var.$font_weight_800;}
+
+// paragraphs
+@mixin grey_text_desc {font-size:var.$font_18;color:var.$text_sub_color;line-height: 150%;}
+
+//buttons
+@mixin button_cta {display:inline-block;background:var.$bg_box_color;border: 1px solid var.$dark_color;padding: 18px 24px;border-radius:var.$radius_10;color:var.$text_white_color;font-weight:var.$font_weight_500;transition:all 0.3s linear;}
+@mixin regular_button {display:inline-block;padding: 18px 24px;border: 2px solid var.$dark_color;border-radius:var.$radius_10;color:var.$text_white_color;font-weight:var.$font_weight_500;transition:all 0.3s linear;background:var.$bg_transparent_color;width:180px;text-align:center;}
+@mixin violet_button {display:inline-block;padding: 18px 24px;border: 2px solid var.$dark_color;border-radius:var.$radius_10;color:var.$text_white_color;font-weight:var.$font_weight_500;transition:all 0.3s linear;background:var.$violet_color;text-align:center;}
+
+@mixin center_absolute {position:absolute;left:50%;top:50%;-webkit-transform:translate(-50%,-50%);transform:translate(-50%,-50%);}
+@mixin reset_center_absolute {position:relative;left:0;top:0;-webkit-transform:none;transform:none;}
+
+//hovers
+@mixin regular_button_hover {background:var.$violet_color;border-color:var.$violet_color;}
+@mixin violet_button_hover {border-color:var.$violet_color;color:var.$text_white_color;background:var.$bg_transparent_color;}

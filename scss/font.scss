@@ -1,0 +1,49 @@
+@use 'modules/variables' as var;
+
+/*Gilroy Italic*/
+@font-face {
+    font-family: 'Gilroy';
+    src: url('#{var.$url_path}/fonts/Gilroy-RegularItalic.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+/*Gilroy Normal*/
+@font-face {
+    font-family: 'Gilroy';
+    src: url('#{var.$url_path}/fonts/Gilroy-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+/*Gilroy - 500*/
+@font-face {
+    font-family: 'Gilroy';
+    src: url('#{var.$url_path}/fonts/Gilroy-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+/*Gilroy Italic*/
+@font-face {
+    font-family: 'Gilroy';
+    src: url('#{var.$url_path}/fonts/Gilroy-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+}
+
+/*Gilroy - Bold*/
+@font-face {
+    font-family: 'Gilroy';
+    src: url('#{var.$url_path}/fonts/Gilroy-Bold.ttf') format('truetype');
+    font-weight: 800;
+    font-style: normal;
+}
+
+/*Gilroy Italic*/
+@font-face {
+    font-family: 'Gilroy';
+    src: url('#{var.$url_path}/fonts/Gilroy-BoldItalic.ttf') format('truetype');
+    font-weight: 800;
+    font-style: italic;
+}

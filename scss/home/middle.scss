@@ -1,0 +1,119 @@
+@use '../modules/variables' as var;
+@use '../modules/mixins' as mixins;
+
+/*Middle*/
+.middle-section {
+    margin-top:220px;
+    .mid-main-box {@include mixins.flex_between;align-items:flex-end;background: url('#{var.$url_path}/images/home/middle-pattern-@2x.webp') no-repeat center top / cover;background-attachment: fixed;padding:80px 24px;
+        .mid-info-box-1 {width:46%;position: relative;padding-left:5vw;
+            h4 {@include mixins.sub_heading;font-size:var.$font_32;margin-bottom:24px;width:100%;color:var.$text_color;display:none;}
+            p {font-size:var.$font_16;line-height:120%;}
+            .middle-img {width:100%;border-top:1px solid var.$border_black;padding-top:24px;}
+        }
+
+        .mid-info-box-2 {width:54%;position: relative;@include mixins.flex_center;align-items:center;padding:140px;overflow:hidden;min-height:780px;
+            h4  {@include mixins.sub_heading;font-size:var.$font_48;margin-bottom:24px;color:var.$text_color;}
+            p {font-size:var.$font_18;line-height:120%;margin-bottom:24px;
+                &:last-child {margin-bottom:0;}
+            }
+
+            .mid-info-2-inner-content {position: relative;}
+        }
+    }
+}
+
+.mid-counter-section {@include mixins.flex_between;align-items:flex-start;padding:40px 0 60px;
+    [class^='step-counter-box'] {width:32%;text-align:center;
+        .step-counter-data {@include mixins.sub_heading;font-size:var.$font_32;width:auto;margin-bottom:16px;color:var.$text_color;display:inline-block;border:1px solid var.$border_black;padding:10px 24px;display:inline-block;}
+        .step-counter-desc {font-size:var.$font_20;line-height:120%;}
+    }
+}
+
+.social-section {
+    padding:0 24px 20px;
+    .social-main-box {position: relative;display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:flex-end;padding:20px 0;border-top:1px solid var.$border_black;
+
+        .social-header-box {display:flex;flex-wrap:wrap;justify-content:space-between;width:100%;align-items:center;}
+        .social-header-icon {display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;
+            &:hover {
+                .hover-social {opacity:1;}
+            }
+        }
+        .social-header-img {width:50px;height:50px;border-radius:var.$radius_100;position: relative;
+            img {border-radius:var.$radius_100;}
+
+            .hover-social {@include mixins.center_absolute;width:50px;height:50px;background:var.$bg_black_color;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;border-radius:var.$radius_100;opacity:0;transition:all 0.3s linear;opacity:1;
+
+                .fa-brands {font-size:var.$font_22;color:var.$text_white_color;}
+            }
+        }
+        .social-btn {margin-bottom:-60px;position: relative;z-index:20;display: block;
+            &.sb-yt {margin-bottom:-40px;}
+        }
+
+        /*Smash Balloon Instagram*/
+        #sb_instagram {
+            .sbi_type_video .sbi_playbtn {font-size:var.$font_20 !important;}
+            .sbi_header_img { 
+                width:50px;height:50px;
+                .sbi_header_img_hover {opacity:1 !important;background:var.$bg_black_color;} 
+            }
+            .sbi_feedtheme_header_text {
+                position: relative;
+                h3 {font-family:var.$font_gilroy;font-weight:var.$font_weight_500;font-size:0;position: relative;
+                    &:before {content:'Instagram';font-family:var.$font_gilroy;font-weight:var.$font_weight_500;font-size:var.$font_16;}
+                }
+                .sbi_bio_info {display:none;}
+            }
+
+            .sbi_load_btn {
+                background:var.$text_color !important;color:var.$text_white_color;font-family:var.$font_gilroy;font-weight:var.$font_weight_500;font-size:var.$font_16;text-transform:uppercase;padding:12px 32px;transition:all 0.3s linear;margin-top:24px !important;
+                &:hover {background:var.$text_color;}
+
+                .sbi_btn_text {color:var.$text_white_color;}
+            }
+        }
+
+        /*Smash Youtube*/
+        .sb_youtube {
+            .sby_header_img { 
+                .sby_header_img_hover {opacity:1 !important;background:var.$bg_black_color;} 
+            }
+            .sby_header_text {
+                h3 {font-family:var.$font_gilroy;font-weight:var.$font_weight_500;font-size:0;position: relative;
+                    &:before {content:'Youtube';font-family:var.$font_gilroy;font-weight:var.$font_weight_500;font-size:var.$font_16;}
+                }
+            }
+
+            .sby_load_btn {
+                background:var.$text_color !important;;color:var.$text_white_color;font-family:var.$font_gilroy;font-weight:var.$font_weight_500;font-size:var.$font_16;text-transform:uppercase;padding:12px 32px;transition:all 0.3s linear;margin-top:24px !important;
+                &:hover {background:var.$text_color;}
+
+                .sby_btn_text {color:var.$text_white_color;}
+            }
+        }
+    }
+}
+
+/*Google Review*/
+.ti-widget.ti-goog {
+    .ti-header {display:flex !important;flex-wrap:wrap !important;align-items:flex-start !important;max-width:155px !important;margin-bottom: -20px !important;padding-left: 25px;
+        .ti-rating-text:nth-of-type(2) {width:100% !important;text-align:left !important;}
+    }
+    .ti-rating-text:first-of-type {display:none !important;}
+    .ti-reviews-container {padding-top:40px !important;
+        .ti-controls {top: 0 !important;right:20px !important;
+            .ti-prev {left:inherit;right:30px !important;}
+
+            .ti-prev, .ti-next {
+                &:after, &:before {background:var.$bg_black_color !important;}
+            }
+        }
+    }
+    .ti-review-content {font-family:var.$font_gilroy !important;}
+    .ti-widget-container {
+        .ti-name, .ti-date {font-family:var.$font_gilroy !important;opacity:1 !important;}
+        .ti-read-more-active {font-family:var.$font_gilroy !important;color:var.$text_color;font-weight:var.$font_weight_500;opacity:1;}
+    }
+}
+/*Middle*/
