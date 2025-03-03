@@ -3,8 +3,8 @@
         <div class="banner-mainbox">
             <!--Banner Image-->
             <div class="banner-video">
-                <video class="cb-video" autoplay loop muted playsinline>
-                    <source src="<?php echo get_content_url(); ?>/videos/banner-cb-loop.mp4" type="video/mp4">
+                <video class="cb-video" autoplay loop muted playsinline poster="<?php echo get_content_url(); ?>/images/home/thumbnail-vid-cb.webp">
+                    <source src="<?php echo get_content_url(); ?>/videos/banner-cb-loop-1.mp4" type="video/mp4">
                     Your browser does not support the video tag.
                 </video>
 
