@@ -44,7 +44,7 @@
                             <i class="fa-brands fa-google"></i>
                         </div>
                     </div>
-                    <span>Google Reviews</span>
+                    <span>Reviews</span>
                 </a>
                 <a href="https://search.google.com/local/writereview?placeid=ChIJKYzYeWnZhVQRP69GwdgT2vQ" target="_blank" class="btn-default social-btn google-btn" style="margin-bottom:0;">Write a review</a>
             </div>
