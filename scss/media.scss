@@ -140,10 +140,6 @@
                 .banner-tagline {transform:scale(0.8) !important;left:0;top:inherit;bottom:-45px;width:110px;height:110px;
                     &:after {width:130px;height:130px;}
                 }
-                .cb-video {
-                    &.is-desktop {display:none;opacity:0;visibility:hidden;}
-                    &.is-mobile {display:block;opacity:1;visibility:visible;}
-                }
                 .bnr-tagline-text,.bnr-tagline-icon {width:90px !important;height:90px !important;}
             }
         }
